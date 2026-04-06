@@ -1,0 +1,1 @@
+I chose an interface for Payable because both Invoice and Employee(+SalariedEmployee) classes is a payable object (speaking in rational way), also needed payable method that overrided in Invoice and SalariedEmployee according to their own need while Invoice dont have to inherit attribute from an unrelated parent class (Employee, in this case).
